@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#EDE7F6">
+
+    <ImageView
+        android:id="@+id/profileIcon"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/baseline_person_24"
+        android:layout_centerHorizontal="true"
+        android:background="#B39DDB"
+        android:padding="25dp"
+        android:elevation="6dp"/>
+
+    <EditText
+        android:id="@+id/firstName"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="First Name"
+        android:textColor="#000"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_below="@id/profileIcon"
+        android:layout_marginTop="30dp"
+        android:elevation="3dp"
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/lastName"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Last Name"
+        android:textColor="#000"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_below="@id/firstName"
+        android:layout_marginTop="12dp"
+        android:elevation="3dp"
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/phoneNumber"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Phone Number"
+        android:textColor="#000"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_below="@id/lastName"
+        android:layout_marginTop="12dp"
+        android:elevation="3dp"
+        android:inputType="phone"/>
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Email"
+        android:textColor="#000"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_below="@id/phoneNumber"
+        android:layout_marginTop="12dp"
+        android:elevation="3dp"
+        android:inputType="textEmailAddress"/>
+
+    <EditText
+        android:id="@+id/address"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Address"
+        android:textColor="#000"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_below="@id/email"
+        android:layout_marginTop="12dp"
+        android:elevation="3dp"/>
+
+    <Button
+        android:id="@+id/saveBtn"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Save Contact"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_below="@id/address"
+        android:layout_marginTop="25dp"
+        android:background="#673AB7"
+        android:textColor="#FFFFFF"
+        android:elevation="6dp"/>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_done_24"
+        app:backgroundTint="#00C853"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="20dp"/>
+
+    <TextView
+        android:id="@+id/devName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="App Developer: Aliyah Mesa"
+        android:textColor="#555"
+        android:textSize="14sp"
+        android:layout_alignParentBottom="true"
+        android:layout_toStartOf="@id/fabSave"
+        android:layout_marginBottom="30dp"
+        android:layout_marginEnd="10dp"/>
+
+</RelativeLayout>
